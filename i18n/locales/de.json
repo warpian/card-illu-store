@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "illu-card · gestalte deine eigene Karte",
+    "description": "Sag uns, was für eine Karte du möchtest, und wir gestalten sie mit den Illustrationen von Saskia Heijmans. Kostenlos, ohne Konto.",
+    "createTitle": "Gestalte deine Karte · illu-card"
+  },
+  "language": "Sprache",
+  "home": {
+    "title": "Gestalte deine eigene Karte",
+    "lead": "Sag uns, für wen deine Karte ist und zu welchem Anlass. Wir stellen sie aus den Illustrationen von Saskia Heijmans zusammen; du schreibst etwas Liebes auf die Rückseite und lädst sie zum Drucken oder Verschicken herunter.",
+    "start": "Mit deiner Karte beginnen",
+    "free": "Kostenlos, ohne Konto. Deine Karte bleibt in deinem eigenen Browser.",
+    "greeting1": "Liebe Grüße!",
+    "greeting2": "Hurra!",
+    "step1Title": "Sag, was du möchtest",
+    "step1Text": "Ein Geburtstag, gute Besserung, ein neues Zuhause: sag es in einem Satz.",
+    "step2Title": "Wir gestalten sie",
+    "step2Text": "Deine Karte entsteht aus Saskias Illustrationen, in ihrem Stil.",
+    "step3Title": "Schreib etwas",
+    "step3Text": "Eine Nachricht und die Adresse auf der Rückseite.",
+    "step4Title": "Drucken oder teilen",
+    "step4Text": "Lade ein A6-PDF zum Drucken herunter, oder die Bilder zum Teilen."
+  },
+  "create": {
+    "more": "Mehr",
+    "rules": "Gestaltungsregeln",
+    "newCard": "Neue Karte",
+    "done": "Fertig",
+    "heading": "Was für eine Karte möchtest du?",
+    "intro": "Sag uns, für wen sie ist und zu welchem Anlass. Wir stellen sie aus den Illustrationen von Saskia Heijmans zusammen.",
+    "example1": "Eine Geburtstagskarte für meine Oma, die ihren Garten liebt",
+    "example2": "Gute Besserung für eine Freundin, die zu Hause auf dem Sofa liegt",
+    "example3": "Eine winterliche Weihnachtskarte mit einem Vögelchen",
+    "example4": "Herzlichen Glückwunsch zum neuen Zuhause",
+    "letUsChoose": "Wir wählen",
+    "portrait": "Hochformat",
+    "landscape": "Querformat",
+    "make": "Meine Karte gestalten",
+    "makeNew": "Eine neue gestalten",
+    "backHeading": "Deine Nachricht auf der Rückseite",
+    "messagePlaceholder": "Liebe …",
+    "address": "Adresse",
+    "addressName": "Name",
+    "addressStreet": "Straße und Hausnummer",
+    "addressCity": "Postleitzahl und Ort",
+    "addressCountry": "Land",
+    "front": "Vorderseite",
+    "back": "Rückseite",
+    "empty": "Hier erscheint deine Karte.",
+    "working": "Wir stellen deine Karte zusammen… das dauert etwa eine halbe Minute.",
+    "resetTitle": "Neue Karte?",
+    "resetText": "Deine aktuelle Karte, deine Nachricht und die Adresse werden gelöscht.",
+    "cancel": "Abbrechen"
+  },
+  "errors": {
+    "noPrompt": "Beschreib die Karte, die du möchtest.",
+    "tooLong": "Fass dich kurz: höchstens {max} Zeichen.",
+    "tooMany": "Du hast viele Karten gestaltet; versuch es in einer Stunde noch einmal.",
+    "refused": "Aus dieser Anfrage können wir keine Karte gestalten.",
+    "failed": "Das Gestalten der Karte hat nicht geklappt. Versuch es noch einmal.",
+    "unavailable": "Karten gestalten ist gerade nicht möglich.",
+    "busy": "Gerade ist viel los; versuch es gleich noch einmal."
+  },
+  "export": {
+    "title": "Deine Karte ist fertig",
+    "text": "Das PDF ist genau A6 (14,8 × 10,5 cm) mit Vorder- und Rückseite, zum Selbstdrucken oder für eine Druckerei. Die Bilder kannst du auch einzeln herunterladen, zum Beispiel zum Teilen.",
+    "pdf": "PDF zum Drucken",
+    "fileFront": "vorderseite",
+    "fileBack": "rueckseite"
+  },
+  "card": {
+    "stamp": "Briefmarke"
+  },
+  "rules": {
+    "title": "Gestaltungsregeln",
+    "errors": "{n} Fehler",
+    "warnings": "{n} Hinweis | {n} Hinweise",
+    "ok": "Regeln ok",
+    "allOk": "Diese Vorderseite folgt allen prüfbaren Regeln.",
+    "single": "Einzelmotiv",
+    "vignette": "Farbfläche",
+    "frame": "Rahmen",
+    "scene": "Szene"
+  },
+  "brand": {
+    "logoAlt": "Illu-ster: nachhaltige Karten, Drucke und Geschenke"
+  }
+}

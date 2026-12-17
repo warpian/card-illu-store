@@ -1,0 +1,12 @@
+# what the image build does not need (it installs and builds itself)
+node_modules
+.nuxt
+.output
+dist
+.data
+# the reference cards are Saskia's product photos: never in the image
+reference
+.idea
+.claude
+Dockerfile
+.dockerignore

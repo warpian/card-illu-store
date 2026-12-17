@@ -1,0 +1,26 @@
+// The look of illu-ster.nl (as on illu.store): sage-blue page, white header with the logo, dark-blue text in
+// Special Elite, mustard for accents. The card itself keeps its own fonts (Caveat, Amatic SC, Nunito on the back).
+$illu-font: 'Special Elite', 'Courier New', monospace;
+
+html, body { background: #B6CECD; color: #042C42; }
+body,
+.v-application,
+.v-application [class*='text-'],
+.v-btn,
+.v-chip,
+.v-field,
+.v-list-item-title,
+.v-card-title,
+input,
+textarea { font-family: $illu-font; letter-spacing: 0; }
+// Special Elite has one weight; a synthesised bold looks smudged
+h1, h2, h3, .v-btn, .v-card-title, [class*='text-h'], .text-subtitle-1, .text-subtitle-2 { font-weight: 400 !important; }
+.v-btn { text-transform: none; }
+
+.font-hand { font-family: 'Caveat', cursive; }
+.font-title { font-family: $illu-font; }
+a:not(.v-btn):not(.v-list-item) { color: #042C42; }
+
+// the white header with the Illu-ster logo
+.illu-header { background: #fff; }
+.illu-logo { display: block; height: auto; }
