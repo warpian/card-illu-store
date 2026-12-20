@@ -1,0 +1,72 @@
+{
+  "note": "Made by scripts/prepare-art.ts from the originals; do not edit.",
+  "background": {
+    "src": "/cards/camper/background.webp",
+    "color": "#0c2e3d"
+  },
+  "thumbnail": "/cards/camper/thumbnail.webp",
+  "variantBox": {
+    "x": 304,
+    "y": 479,
+    "width": 1097,
+    "height": 519
+  },
+  "variants": [
+    {
+      "id": "red",
+      "src": "/cards/camper/red.webp",
+      "swatch": [
+        "#fefde8",
+        "#c73e23"
+      ]
+    },
+    {
+      "id": "orange",
+      "src": "/cards/camper/orange.webp",
+      "swatch": [
+        "#fefde8",
+        "#f36d39"
+      ]
+    },
+    {
+      "id": "pink",
+      "src": "/cards/camper/pink.webp",
+      "swatch": [
+        "#fefde8",
+        "#f7bbad"
+      ]
+    },
+    {
+      "id": "sand",
+      "src": "/cards/camper/sand.webp",
+      "swatch": [
+        "#fefde8",
+        "#c3b063"
+      ]
+    },
+    {
+      "id": "olive",
+      "src": "/cards/camper/olive.webp",
+      "swatch": [
+        "#fefde8",
+        "#b2a637"
+      ]
+    },
+    {
+      "id": "mint",
+      "src": "/cards/camper/mint.webp",
+      "swatch": [
+        "#fefde8",
+        "#abd3bd"
+      ]
+    },
+    {
+      "id": "brown",
+      "src": "/cards/camper/brown.webp",
+      "swatch": [
+        "#ebd4a8",
+        "#a15d21"
+      ]
+    }
+  ]
+}
