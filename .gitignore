@@ -3,9 +3,11 @@ node_modules/
 .output/
 dist
 .data/
-public/library/library.json
 
 # Saskia Heijmans' product photos (reference/illu-wholesale/*.jpg|png, from illu-wholesale.nl): copyrighted and large.
 # cards.json lists them, with their shop pages, to download them again; design-rules.md is in git.
 reference/illu-wholesale/*.jpg
 reference/illu-wholesale/*.png
+# Saskia Heijmans' original drawings in print resolution: never in git. scripts/prepare-art.ts makes the web
+# versions in public/cards/ from them.
+originals/

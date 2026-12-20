@@ -1,5 +1,5 @@
-// Checks the front of a card against the illu-ster design rules (reference/design-rules.md). Meant for generated
-// cards: the agent's output is rejected on errors and its warnings are fed back or shown for review.
+// Checks the front of a card against the illu-ster design rules (reference/design-rules.md): for checking a new base
+// card, and a customer's text and colour choices on it, against Saskia's rules.
 // Pure TypeScript without Vue or Nuxt, so it runs in the editor, on a server and from the command line
 // (scripts/check-card.ts). Geometry is in card units (10 per mm) and uses bounding boxes, so it is approximate.
 import type { Card, CardItem, ImageItem, TextItem } from './card'

@@ -41,8 +41,8 @@ export interface CardFront {
 export interface Card {
   version: 1
   orientation: Orientation
-  /** the request the front was generated from */
-  prompt?: string
+  /** the base card the front is made from, and the customer's choices (shared/base-cards.ts) */
+  base?: { id: string; choices: Record<string, string> }
   front: CardFront
   back: {
     background: string
@@ -60,6 +60,12 @@ export const CARD_SHORT = 105 * MM
 /** Illu-ster's cards have round corners: about 4 mm, measured on the product photos (reference/illu-wholesale) */
 export const CORNER_RADIUS = 4 * MM
 
+/** the paper the cards are printed on (a scan, made card-sized by scripts/prepare-art.ts). The editor draws it under
+ * both sides and multiplies everything else onto it, as ink on paper; a print file leaves it out. */
+export function paperFor(orientation: Orientation) {
+  return `/cards/paper-${orientation}.webp`
+}
+
 export function cardSize(orientation: Orientation) {
   return orientation === 'landscape' ? { width: CARD_LONG, height: CARD_SHORT } : { width: CARD_SHORT, height: CARD_LONG }
 }
@@ -71,19 +77,3 @@ export const FONTS = [
   { value: 'Playfair Display', title: 'Klassiek' },
   { value: 'Nunito', title: 'Eenvoudig' },
 ]
-
-/** one illustration of the library, as scripts/build-library.mjs writes it to library.json */
-export interface LibraryItem {
-  id: string
-  label: string
-  src: string
-  width?: number
-  height?: number
-  meta?: import('./design-rules').AssetMeta
-}
-
-export interface LibraryCategory {
-  id: string
-  label: string
-  items: LibraryItem[]
-}

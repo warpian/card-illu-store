@@ -1,14 +1,20 @@
 import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
 
-// illu-card: a postcard composed by Claude from Saskia Heijmans' illustrations. A Nuxt server: the pages, plus
-// POST /api/generate (server/api) that has Claude compose the front. The card itself is kept in the browser.
+// illu-card: choose an Illu-ster base card (shared/base-cards.ts), make it yours (colours, text), write the back and
+// download it. Everything happens in the browser; the card is kept in localStorage.
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
   devtools: { enabled: false },
   ssr: true,
   modules: ['@nuxtjs/i18n'],
-  // the card page depends on the screen size and the card in localStorage: render it in the browser only
-  routeRules: Object.fromEntries(['', '/en', '/de', '/fr'].map((p) => [`${p}/create`, { ssr: false }])),
+  // the card maker is the start page (/, /en, /de, /fr). It depends on the screen size and the card in localStorage:
+  // render it in the browser only. The old /create addresses lead to it.
+  routeRules: Object.fromEntries(
+    ['', '/en', '/de', '/fr'].flatMap((p) => [
+      [p || '/', { ssr: false }],
+      [`${p}/create`, { redirect: { to: p || '/', statusCode: 301 } }],
+    ]),
+  ),
   // Dutch at /, the other languages under /en, /de and /fr; texts in i18n/locales/<code>.json
   i18n: {
     locales: [

@@ -1,42 +1,18 @@
 {
   "meta": {
     "title": "illu-card · créez votre propre carte",
-    "description": "Dites-nous quelle carte vous souhaitez et nous la créons avec les illustrations de Saskia Heijmans. Gratuit, sans compte.",
-    "createTitle": "Créez votre carte · illu-card"
+    "description": "Choisissez une carte Illu-ster, personnalisez-la et écrivez un petit mot au dos. Gratuit, sans compte."
   },
   "language": "Langue",
-  "home": {
-    "title": "Créez votre propre carte",
-    "lead": "Dites-nous à qui est destinée votre carte et pour quelle occasion. Nous la composons avec les illustrations de Saskia Heijmans ; vous écrivez un petit mot au dos et la téléchargez pour l’imprimer ou l’envoyer.",
-    "start": "Commencer ma carte",
-    "free": "Gratuit, sans compte. Votre carte reste dans votre propre navigateur.",
-    "greeting1": "Bisous !",
-    "greeting2": "Hourra !",
-    "step1Title": "Dites ce que vous voulez",
-    "step1Text": "Un anniversaire, un prompt rétablissement, une nouvelle maison : dites-le en une phrase.",
-    "step2Title": "Nous la créons",
-    "step2Text": "Votre carte est composée à partir des illustrations de Saskia, dans son style.",
-    "step3Title": "Écrivez un mot",
-    "step3Text": "Un message et l’adresse au dos.",
-    "step4Title": "Imprimez ou partagez",
-    "step4Text": "Téléchargez un PDF A6 à imprimer, ou les images à partager."
-  },
   "create": {
     "more": "Plus",
     "rules": "Règles de design",
     "newCard": "Nouvelle carte",
     "done": "Terminé",
-    "heading": "Quelle carte souhaitez-vous ?",
-    "intro": "Dites-nous à qui elle est destinée et pour quelle occasion. Nous la composons avec les illustrations de Saskia Heijmans.",
-    "example1": "Une carte d’anniversaire pour ma grand-mère, qui adore son jardin",
-    "example2": "Prompt rétablissement pour une amie clouée sur le canapé",
-    "example3": "Une carte de Noël hivernale avec un petit oiseau",
-    "example4": "Félicitations pour votre nouvelle maison",
-    "letUsChoose": "Au choix",
-    "portrait": "Portrait",
-    "landscape": "Paysage",
-    "make": "Créer ma carte",
-    "makeNew": "En créer une autre",
+    "chooseCard": "Choisissez votre carte",
+    "customize": "Personnalisez-la",
+    "noText": "Sans texte",
+    "ownText": "Ou écrivez votre propre texte",
     "backHeading": "Votre message au dos",
     "messagePlaceholder": "Cher …",
     "address": "Adresse",
@@ -46,20 +22,9 @@
     "addressCountry": "Pays",
     "front": "Recto",
     "back": "Verso",
-    "empty": "Votre carte apparaîtra ici.",
-    "working": "Nous composons votre carte… cela prend environ une demi-minute.",
     "resetTitle": "Nouvelle carte ?",
     "resetText": "Votre carte actuelle, votre message et l’adresse seront effacés.",
     "cancel": "Annuler"
-  },
-  "errors": {
-    "noPrompt": "Décrivez la carte que vous souhaitez.",
-    "tooLong": "Soyez bref : {max} caractères au maximum.",
-    "tooMany": "Vous avez créé beaucoup de cartes ; réessayez dans une heure.",
-    "refused": "Nous ne pouvons pas créer de carte à partir de cette demande.",
-    "failed": "La création de la carte a échoué. Veuillez réessayer.",
-    "unavailable": "La création de cartes n’est pas disponible pour le moment.",
-    "busy": "Il y a beaucoup de monde en ce moment ; réessayez dans un instant."
   },
   "export": {
     "title": "Votre carte est prête",

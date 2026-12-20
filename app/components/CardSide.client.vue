@@ -22,6 +22,10 @@
         <v-image v-if="it.type === 'image' && ready.get(it.src)" :config="imageConfig(it)" />
         <v-text v-else-if="it.type === 'text'" :config="textConfig(it)" />
       </template>
+
+      <!-- the paper it is printed on, multiplied over the whole side: the same as multiplying the side onto the
+           paper (ink on paper), but the side's own layers stay opaque to each other -->
+      <v-image v-if="ready.get(paper)" :config="{ x: 0, y: 0, width: size.width, height: size.height, image: ready.get(paper), globalCompositeOperation: 'multiply' }" />
     </v-layer>
   </v-stage>
 </template>
@@ -31,6 +35,7 @@
 import type Konva from 'konva'
 import type { CardItem, ImageItem, Side, TextItem } from '~/composables/useCard'
 import { CORNER_RADIUS, FONTS } from '~/composables/useCard'
+import { paperFor } from '#shared/card'
 
 const { t } = useI18n()
 
@@ -45,8 +50,11 @@ const size = computed(() => sizeOf())
 const data = computed(() => card.value[props.sideName])
 const lineColor = computed(() => (isDark(data.value.background) ? 'rgba(255,255,255,.45)' : 'rgba(47,42,38,.35)'))
 
-// load every illustration used on this side
+const paper = computed(() => paperFor(card.value.orientation))
+
+// load the paper and every illustration used on this side
 watchEffect(() => {
+  loadImage(paper.value).catch(() => {})
   for (const it of data.value.items) if (it.type === 'image') loadImage(it.src).catch(() => {})
 })
 
@@ -105,7 +113,7 @@ onMounted(() => {
 /** the side as a PNG data URL at the given number of pixels per card unit */
 async function toDataURL(pixelsPerUnit: number): Promise<string> {
   const stage = stageRef.value!.getNode()
-  await Promise.all(data.value.items.filter((i) => i.type === 'image').map((i) => loadImage((i as ImageItem).src).catch(() => null)))
+  await Promise.all([paper.value, ...data.value.items.filter((i) => i.type === 'image').map((i) => (i as ImageItem).src)].map((src) => loadImage(src).catch(() => null)))
   if (document.fonts) await Promise.all(FONTS.map((f) => document.fonts.load(`40px "${f.value}"`))).catch(() => {})
   await nextTick()
   return stage.toDataURL({ pixelRatio: pixelsPerUnit / props.scale, mimeType: 'image/png' })

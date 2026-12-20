@@ -1,42 +1,18 @@
 {
   "meta": {
     "title": "illu-card · maak je eigen kaart",
-    "description": "Vertel wat voor kaart je wilt en wij maken hem met de illustraties van Saskia Heijmans. Gratis, zonder account.",
-    "createTitle": "Maak je kaart · illu-card"
+    "description": "Kies een kaart van Illu-ster, maak hem van jou en schrijf er iets liefs achterop. Gratis, zonder account."
   },
   "language": "Taal",
-  "home": {
-    "title": "Maak je eigen kaart",
-    "lead": "Vertel ons voor wie je kaart is en waarvoor. Wij stellen hem samen met de illustraties van Saskia Heijmans; jij schrijft er iets liefs achterop en downloadt hem om te printen of te versturen.",
-    "start": "Begin met je kaart",
-    "free": "Gratis, zonder account. Je kaart blijft in je eigen browser.",
-    "greeting1": "Groetjes!",
-    "greeting2": "Hoera!",
-    "step1Title": "Vertel wat je wilt",
-    "step1Text": "Een verjaardag, beterschap, een nieuw huis: zeg het in een zin.",
-    "step2Title": "Wij maken hem",
-    "step2Text": "Je kaart wordt samengesteld uit Saskia’s illustraties, in haar stijl.",
-    "step3Title": "Schrijf iets",
-    "step3Text": "Een bericht en het adres op de achterkant.",
-    "step4Title": "Print of deel",
-    "step4Text": "Download een A6-PDF om te printen, of de plaatjes om te delen."
-  },
   "create": {
     "more": "Meer",
     "rules": "Ontwerpregels",
     "newCard": "Nieuwe kaart",
     "done": "Klaar",
-    "heading": "Wat voor kaart wil je?",
-    "intro": "Vertel voor wie hij is en waarvoor. Wij stellen hem samen met de illustraties van Saskia Heijmans.",
-    "example1": "Een verjaardagskaart voor mijn oma, die dol is op haar tuin",
-    "example2": "Beterschap voor een vriendin die thuis op de bank ligt",
-    "example3": "Een winterse kerstkaart met een vogeltje",
-    "example4": "Gefeliciteerd met jullie nieuwe huis",
-    "letUsChoose": "Laat ons kiezen",
-    "portrait": "Staand",
-    "landscape": "Liggend",
-    "make": "Maak mijn kaart",
-    "makeNew": "Maak een nieuwe",
+    "chooseCard": "Kies je kaart",
+    "customize": "Maak hem van jou",
+    "noText": "Geen tekst",
+    "ownText": "Of schrijf je eigen tekst",
     "backHeading": "Je bericht op de achterkant",
     "messagePlaceholder": "Lieve …",
     "address": "Adres",
@@ -46,20 +22,9 @@
     "addressCountry": "Land",
     "front": "Voorkant",
     "back": "Achterkant",
-    "empty": "Je kaart verschijnt hier.",
-    "working": "We stellen je kaart samen… dit duurt ongeveer een halve minuut.",
     "resetTitle": "Nieuwe kaart?",
     "resetText": "Je huidige kaart, je bericht en het adres worden gewist.",
     "cancel": "Annuleer"
-  },
-  "errors": {
-    "noPrompt": "Beschrijf de kaart die je wilt.",
-    "tooLong": "Houd het kort: hoogstens {max} tekens.",
-    "tooMany": "Je hebt veel kaarten gemaakt; probeer het over een uur nog eens.",
-    "refused": "Van dit verzoek kunnen we geen kaart maken.",
-    "failed": "Het maken van de kaart is mislukt. Probeer het nog eens.",
-    "unavailable": "Kaarten maken is nu niet beschikbaar.",
-    "busy": "Het is even druk; probeer het zo nog eens."
   },
   "export": {
     "title": "Je kaart is klaar",

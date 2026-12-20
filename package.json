@@ -3,16 +3,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "library": "node scripts/build-library.mjs",
     "check-card": "node scripts/check-card.ts",
-    "dev": "npm run library && nuxt dev",
-    "build": "npm run library && nuxt build",
-    "generate": "npm run library && nuxt generate",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "prepare-art": "node scripts/prepare-art.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.22.0",
     "@fontsource/amatic-sc": "^5.3.1",
     "@fontsource/caveat": "^5.3.1",
     "@fontsource/nunito": "^5.3.1",
@@ -29,6 +28,7 @@
   },
   "devDependencies": {
     "sass": "^1.109.0",
+    "sharp": "^0.35.6",
     "vite-plugin-vuetify": "^2.1.3"
   }
 }

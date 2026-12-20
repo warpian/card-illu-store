@@ -1,5 +1,5 @@
 <template>
-  <!-- the design-rule check of the front (shared/design-rules.ts), to see how a generated card scores -->
+  <!-- the design-rule check of the front (shared/design-rules.ts), to see how a card scores -->
   <v-menu :close-on-content-click="false" location="bottom end" max-width="420">
     <template #activator="{ props: menu }">
       <v-btn v-bind="menu" variant="tonal" :color="color" :prepend-icon="icon" :aria-label="t('rules.title')">

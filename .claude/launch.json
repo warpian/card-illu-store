@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "card-illu-store",
-      "runtimeExecutable": "bash",
-      "runtimeArgs": ["-c", "set -a; f=~/Projects/RefactorZen/websites/transip/sites/card-illu-store/.env; [ -f \"$f\" ] && . \"$f\"; set +a; exec npm run dev -- --port 3000"],
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "3000"],
       "port": 3000
     }
   ]

@@ -1,5 +1,5 @@
 # illu-card as one container: the Nuxt server (Nitro) with the site, built from this folder.
-# Built and shipped by the transip project (sites/card-illu-store); needs ANTHROPIC_API_KEY at run time.
+# Built and shipped by the transip project (sites/card-illu-store). Needs no settings or secrets.
 FROM node:22-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./

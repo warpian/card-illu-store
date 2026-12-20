@@ -6,6 +6,8 @@ dist
 .data
 # the reference cards are Saskia's product photos: never in the image
 reference
+# Saskia's original drawings in print resolution: never on the server (the web versions are in public/cards)
+originals
 .idea
 .claude
 Dockerfile

@@ -1,42 +1,18 @@
 {
   "meta": {
     "title": "illu-card · make your own card",
-    "description": "Tell us what card you would like and we make it with Saskia Heijmans’ illustrations. Free, no account needed.",
-    "createTitle": "Make your card · illu-card"
+    "description": "Choose an Illu-ster card, make it yours and write something kind on the back. Free, no account needed."
   },
   "language": "Language",
-  "home": {
-    "title": "Make your own card",
-    "lead": "Tell us who your card is for and what it is for. We put it together from Saskia Heijmans’ illustrations; you write something kind on the back and download it to print or send.",
-    "start": "Start your card",
-    "free": "Free, no account needed. Your card stays in your own browser.",
-    "greeting1": "Hello!",
-    "greeting2": "Hooray!",
-    "step1Title": "Say what you want",
-    "step1Text": "A birthday, get well soon, a new home: say it in one sentence.",
-    "step2Title": "We make it",
-    "step2Text": "Your card is put together from Saskia’s illustrations, in her style.",
-    "step3Title": "Write something",
-    "step3Text": "A message and the address on the back.",
-    "step4Title": "Print or share",
-    "step4Text": "Download an A6 PDF to print, or the pictures to share."
-  },
   "create": {
     "more": "More",
     "rules": "Design rules",
     "newCard": "New card",
     "done": "Done",
-    "heading": "What card would you like?",
-    "intro": "Tell us who it is for and what it is for. We put it together from Saskia Heijmans’ illustrations.",
-    "example1": "A birthday card for my grandma, who loves her garden",
-    "example2": "Get well soon for a friend who is stuck on the sofa at home",
-    "example3": "A wintry Christmas card with a little bird",
-    "example4": "Congratulations on your new home",
-    "letUsChoose": "Let us choose",
-    "portrait": "Portrait",
-    "landscape": "Landscape",
-    "make": "Make my card",
-    "makeNew": "Make a new one",
+    "chooseCard": "Choose your card",
+    "customize": "Make it yours",
+    "noText": "No text",
+    "ownText": "Or write your own",
     "backHeading": "Your message on the back",
     "messagePlaceholder": "Dear …",
     "address": "Address",
@@ -46,20 +22,9 @@
     "addressCountry": "Country",
     "front": "Front",
     "back": "Back",
-    "empty": "Your card appears here.",
-    "working": "We are putting your card together… this takes about half a minute.",
     "resetTitle": "New card?",
     "resetText": "Your current card, your message and the address will be cleared.",
     "cancel": "Cancel"
-  },
-  "errors": {
-    "noPrompt": "Describe the card you would like.",
-    "tooLong": "Keep it short: {max} characters at most.",
-    "tooMany": "You have made a lot of cards; please try again in an hour.",
-    "refused": "We cannot make a card from this request.",
-    "failed": "Making the card did not work. Please try again.",
-    "unavailable": "Making cards is not available right now.",
-    "busy": "It is busy at the moment; please try again shortly."
   },
   "export": {
     "title": "Your card is ready",

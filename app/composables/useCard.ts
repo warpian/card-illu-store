@@ -1,5 +1,5 @@
-// The postcard being made: one card per browser, kept in localStorage. The front is generated on the server
-// (server/api/generate.post.ts); the back's message and address are filled in by the customer.
+// The postcard being made: one card per browser, kept in localStorage. The front is a base card with the customer's
+// choices (shared/base-cards.ts, useBaseCard.ts); the back's message and address are filled in by the customer.
 import { cardSize, type Card, type CardFront, type Orientation } from '#shared/card'
 
 export type { Card, CardFront, CardItem, ImageItem, Orientation, Side, TextItem } from '#shared/card'
@@ -40,9 +40,9 @@ function size(orientation = card.value.orientation) {
   return cardSize(orientation)
 }
 
-/** a freshly generated front replaces the old one; the message and address on the back stay */
-function setFront(orientation: Orientation, front: CardFront, prompt: string) {
-  card.value = { ...card.value, orientation, front, prompt }
+/** a new front (another base card, or other choices) replaces the old one; the message and address on the back stay */
+function setFront(orientation: Orientation, front: CardFront, base: NonNullable<Card['base']>) {
+  card.value = { ...card.value, orientation, front, base }
   save()
 }
 
@@ -63,8 +63,11 @@ function load() {
       const saved = JSON.parse(json) as Card
       if (saved.version === 1) {
         card.value = { ...newCard(), ...saved, back: { ...newCard().back, ...saved.back } }
-        // a front made with the old editor (no prompt) uses library paths that no longer exist: keep only the back
-        if (!saved.prompt) card.value = { ...card.value, orientation: newCard().orientation, front: newCard().front }
+        // a front not made from a base card (the old editor or the AI generator, now gone): keep only the back
+        if (!saved.base) {
+          const { prompt: _, ...rest } = card.value as Card & { prompt?: string }
+          card.value = { ...rest, orientation: newCard().orientation, front: newCard().front }
+        }
       }
     }
   } catch {
